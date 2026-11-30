@@ -79,10 +79,16 @@ Sửa `extension.json` → tăng `version` → push lên `main` → cập nhật
 Mở issue hoặc pull request. Mọi thay đổi phải giữ nguyên tắc: chỉ mod hình ảnh, không gian lận, không đóng gói tài sản thương hiệu.
 
 ## ✍️ Tác giả / Authors <a name = "authors"></a>
-- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project**
+- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project** (extension, manifest, launcher).
+- Tác giả các dự án GitHub liên quan tới game này / Authors of the related GitHub projects:
+  - [LukeRoss00/gta5-real-mod](https://github.com/LukeRoss00/gta5-real-mod) — tác giả **LukeRoss00**, giấy phép Không có LICENSE (tham khảo: mod hình ảnh, người dùng nhập)
+  - [NarutoUA/gta5_fsr](https://github.com/NarutoUA/gta5_fsr) — tác giả **NarutoUA**, giấy phép MIT (tham khảo: ASI hình ảnh)
+  - [FranklinClintonDev/gta-v-source-code-guide](https://github.com/FranklinClintonDev/gta-v-source-code-guide) — tác giả **FranklinClintonDev**, giấy phép Không có LICENSE (tham khảo)
+  - [Guad/NativeUI](https://github.com/Guad/NativeUI) — tác giả **Guad**, giấy phép MIT (tham khảo)
+- Danh sách đầy đủ (gồm trình quản lý mod, công cụ chung, phần mềm đi kèm, dự án không tích hợp và lý do): **[CREDITS.md](CREDITS.md)**.
 
 ## 🎉 Ghi nhận / Acknowledgements <a name = "acknowledgement"></a>
-- Tham khảo: Nexus-Mods/fomod-installer, LukeRoss00/gta5-real-mod, NarutoUA/gta5_fsr, Guad/NativeUI, gta5-mods.com, GameBanana; mô hình extension của Aniyomi / Mangayomi / Nekoyomi.
+- Mô hình extension: aniyomiorg/aniyomi, kodjodevf/mangayomi, Seguaz/Nekoyomi. Quản lý mod: SpectrumQT/XXMI-Launcher, SilvVF/HoyoModManagerGo, jpbhatt21 & uyujkk/Integrated Mod Manager, Nexus-Mods/NexusMods.App.
 - Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với nhà phát hành.
 
 ## Giấy phép / License
